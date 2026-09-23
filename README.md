@@ -1,5 +1,11 @@
 # ABC Analysis Dashboard
 
+### Youtube Video
+Click on the image below to access the video tutorial that explains the concept behind this solution
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=z9DD0cWlEAg"><img src="https://i.ytimg.com/vi/z9DD0cWlEAg/hqdefault.jpg" alt="I Built a Supply Chain Dashboard in Minutes with Claude Cowork - No Code Required"></a>
+</div>
+
 ## What Is This?
 
 A self-contained, browser-based dashboard that performs ABC inventory analysis on sales transaction data. It classifies products by revenue contribution (Pareto principle), visualizes the results with interactive charts, and measures demand variability to support inventory planning decisions.
@@ -139,3 +145,10 @@ The upload expects a tabular file with these columns:
 | `TO` | Number | Turnover (revenue amount) |
 
 Column name matching is flexible — the parser also accepts lowercase and common variations like `Turnover` for `TO`.
+
+## Go further
+
+- **The full write-up, with the reasoning behind the code:** [What is Supply Chain Analytics?](https://www.samirsaci.com/what-is-supply-chain-analytics-2/?utm_source=github&utm_medium=readme&utm_campaign=dashboard-claude-cowork)
+- **The video:** [I Built a Supply Chain Dashboard in Minutes with Claude Cowork - No Code Required](https://youtu.be/z9DD0cWlEAg)
+- **Test what you learned:** the [Supply Science App](https://supply-science.com/?utm_source=github&utm_medium=readme&utm_campaign=dashboard-claude-cowork) has quizzes and video lessons on supply chain analytics, free and in the browser.
+- **100+ case studies with their source code:** [samirsaci.com](https://www.samirsaci.com/?utm_source=github&utm_medium=readme&utm_campaign=dashboard-claude-cowork)
